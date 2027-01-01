@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "meteorlegacy",
+    "name": "Meteor Legacy 1.12.2",
+    "description": "Meteor Client 1.21.4 魔改版自定义模块（666、PacketSpam、FlightSpeedBypass）的 1.12.2 Forge 移植。",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://meteorclient.com",
+    "updateUrl": "",
+    "authorList": ["Meteor Legacy Port"],
+    "credits": "Meteor Development（原始 Meteor Client 设计）",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "dependencies": []
+  }
+]
